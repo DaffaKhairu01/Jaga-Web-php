@@ -41,4 +41,4 @@ Dibuat sebagai proyek latihan belajar secara otodidak, dengan bantuan Google Gem
 6. Jadwalkan monitor.php secara berkala (15 sampai 30 menit sekali) melalui Task Scheduler di Windows.
 
 ## !NOTE!
-Alat ini bukan jaminan website 100% kebal diretas. Fungsinya membantu pemeriksaan awal dan memberi peringatan dini saat ada perubahan file.
+Alat ini tidak menjamin website 100% aman dari peretasan. Fungsinya membantu pemeriksaan awal dan memberi peringatan dini saat ada perubahan file.
