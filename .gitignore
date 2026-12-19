@@ -1,0 +1,5 @@
+config.php
+baseline.json
+last_alert.json
+*.pdf
+.env
